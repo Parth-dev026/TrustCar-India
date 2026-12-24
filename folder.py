@@ -1,2 +1,5 @@
 print("hello")
 print("world")
+print("this is a test")
+print("this is another test")
+print("this is a final test")
